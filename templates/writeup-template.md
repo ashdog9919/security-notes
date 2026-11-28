@@ -18,3 +18,6 @@ Concepts, tools, mistakes.
 ## Questions I still have
 
 ## Related notes
+
+## Flashcards
+- Question :: Answer
